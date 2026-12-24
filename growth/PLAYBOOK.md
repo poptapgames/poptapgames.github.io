@@ -67,7 +67,7 @@ Use `{{games_grid}}` to drop in the three game cards.
 - [ ] Google Search Console: verify site, submit sitemap
 - [ ] Bing Webmaster Tools: import from Search Console
 - [ ] itch.io and Game Jolt game pages link to poptapgames.com
-- [ ] GitHub org profile and repo home pages point to poptapgames.com
+- [x] GitHub org profile and repo home pages point to poptapgames.com
 - [ ] CrazyGames submission (opens to new developers 2027-01-10)
 - [ ] Y8 submission (their portal was broken on 2026-12-23, retry)
 - [ ] Free web game directories that accept self-submissions (check each one's rules first)
