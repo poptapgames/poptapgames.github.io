@@ -64,7 +64,7 @@ Use `{{games_grid}}` to drop in the three game cards.
 
 ## Off-site list (owner or control session does these; the weekly agent only reminds)
 - [x] poptapgames.com live, HTTPS, sitemap, robots, llms.txt, IndexNow key
-- [ ] Google Search Console: verify site, submit sitemap
+- [x] Google Search Console: site verified and sitemap submitted (2026-12-24)
 - [ ] Bing Webmaster Tools: import from Search Console
 - [ ] itch.io and Game Jolt game pages link to poptapgames.com
 - [x] GitHub org profile and repo home pages point to poptapgames.com
