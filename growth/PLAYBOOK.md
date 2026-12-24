@@ -51,8 +51,6 @@ Use `{{games_grid}}` to drop in the three game cards.
 1. Swirlpop: every perk ranked, and which to buy first
 2. Stackpop: every perk ranked, and which to buy first
 3. Gempop: every perk ranked, and which to buy first
-4. Idle game vs clicker game vs incremental game: what is the difference
-5. How offline earnings work in idle games
 6. Free games you can play with one hand
 7. Free browser games for short breaks (5 minutes or less)
 8. Swirlpop awards: the full list and how to earn each one (read the award list from the source)
