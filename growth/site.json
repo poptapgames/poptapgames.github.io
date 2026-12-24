@@ -1,0 +1,109 @@
+{
+ "built": "2026-12-24",
+ "live": 12,
+ "guides": 4,
+ "held": [
+  {
+   "url": "/guides/chromebook-games-no-download/",
+   "date": "2027-01-07"
+  },
+  {
+   "url": "/guides/free-games-to-play-when-bored/",
+   "date": "2026-12-31"
+  },
+  {
+   "url": "/guides/games-that-work-offline/",
+   "date": "2027-01-21"
+  },
+  {
+   "url": "/guides/what-is-prestige-in-idle-games/",
+   "date": "2027-01-14"
+  }
+ ],
+ "pages": [
+  {
+   "url": "/about/",
+   "title": "About Pop Tap Games",
+   "type": "page",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/games/gempop/",
+   "title": "Gempop: free gem clicker game",
+   "type": "game",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/games/",
+   "title": "All games",
+   "type": "page",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/games/stackpop/",
+   "title": "Stackpop: free money clicker game",
+   "type": "game",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/games/swirlpop/",
+   "title": "Swirlpop: free lollipop clicker game",
+   "type": "game",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/guides/gempop-tips-and-strategy/",
+   "title": "Gempop tips and strategy: how to progress faster",
+   "type": "guide",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/guides/",
+   "title": "Guides and tips",
+   "type": "page",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/guides/stackpop-tips-and-strategy/",
+   "title": "Stackpop tips and strategy: how to progress faster",
+   "type": "guide",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/guides/swirlpop-tips-and-strategy/",
+   "title": "Swirlpop tips and strategy: how to progress faster",
+   "type": "guide",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/guides/what-is-an-idle-clicker-game/",
+   "title": "What is an idle clicker game? A plain-English guide",
+   "type": "guide",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/",
+   "title": "Pop Tap Games: free idle clicker games to play in your browser",
+   "type": "page",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  },
+  {
+   "url": "/privacy/",
+   "title": "Privacy",
+   "type": "page",
+   "date": "2026-12-24",
+   "updated": "2026-12-24"
+  }
+ ]
+}
