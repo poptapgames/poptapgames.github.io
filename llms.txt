@@ -17,7 +17,7 @@
 
 ## Facts
 
-- Price: free. No in-app purchases and no ads as of 2026-12-28.
+- Price: free. No in-app purchases and no ads as of 2026-12-29.
 - Platforms: any modern web browser. Can be added to a phone home screen as an app.
 - Genre: idle game, clicker game, incremental game, tapper.
 - Saves: stored on the player's own device. No account is needed.
