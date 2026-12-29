@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24 11:28",
+ "checked": "2026-12-28 23:54",
  "days": {
   "2026-12-11": {
    "gempop": {
@@ -249,11 +249,84 @@
     "uniques": 0
    },
    "swirlpop": {
+    "count": 2,
+    "uniques": 2
+   }
+  },
+  "2026-12-25": {
+   "gempop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "poptapgames.github.io": {
+    "count": 0,
+    "uniques": 0
+   },
+   "stackpop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "swirlpop": {
+    "count": 0,
+    "uniques": 0
+   }
+  },
+  "2026-12-26": {
+   "gempop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "poptapgames.github.io": {
+    "count": 0,
+    "uniques": 0
+   },
+   "stackpop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "swirlpop": {
+    "count": 0,
+    "uniques": 0
+   }
+  },
+  "2026-12-27": {
+   "gempop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "poptapgames.github.io": {
+    "count": 0,
+    "uniques": 0
+   },
+   "stackpop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "swirlpop": {
+    "count": 0,
+    "uniques": 0
+   }
+  },
+  "2026-12-28": {
+   "gempop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "poptapgames.github.io": {
+    "count": 0,
+    "uniques": 0
+   },
+   "swirlpop": {
     "count": 0,
     "uniques": 0
    }
   }
  },
- "paths": {},
- "referrers": {}
+ "paths": {
+  "/bradyonapp/swirlpop": 1,
+  "/poptapgames/swirlpop": 1
+ },
+ "referrers": {
+  "github.com": 2
+ }
 }
