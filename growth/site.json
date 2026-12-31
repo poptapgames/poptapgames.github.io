@@ -1,15 +1,11 @@
 {
- "built": "2026-12-30",
- "live": 12,
- "guides": 4,
+ "built": "2026-12-31",
+ "live": 13,
+ "guides": 5,
  "held": [
   {
    "url": "/guides/chromebook-games-no-download/",
    "date": "2027-01-07"
-  },
-  {
-   "url": "/guides/free-games-to-play-when-bored/",
-   "date": "2026-12-31"
   },
   {
    "url": "/guides/games-that-work-offline/",
@@ -33,36 +29,43 @@
    "url": "/about/",
    "title": "About Pop Tap Games",
    "type": "page",
-   "date": "2026-12-30",
-   "updated": "2026-12-30"
+   "date": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "url": "/games/gempop/",
    "title": "Gempop: free gem clicker game",
    "type": "game",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "updated": "2026-12-24"
   },
   {
    "url": "/games/",
    "title": "All games",
    "type": "page",
-   "date": "2026-12-30",
-   "updated": "2026-12-30"
+   "date": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "url": "/games/stackpop/",
    "title": "Stackpop: free money clicker game",
    "type": "game",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "updated": "2026-12-24"
   },
   {
    "url": "/games/swirlpop/",
    "title": "Swirlpop: free lollipop clicker game",
    "type": "game",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "updated": "2026-12-24"
+  },
+  {
+   "url": "/guides/free-games-to-play-when-bored/",
+   "title": "Free games to play when you are bored (no download)",
+   "type": "guide",
+   "date": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "url": "/guides/gempop-tips-and-strategy/",
@@ -75,8 +78,8 @@
    "url": "/guides/",
    "title": "Guides and tips",
    "type": "page",
-   "date": "2026-12-30",
-   "updated": "2026-12-30"
+   "date": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "url": "/guides/stackpop-tips-and-strategy/",
@@ -103,14 +106,14 @@
    "url": "/",
    "title": "Pop Tap Games: free idle clicker games to play in your browser",
    "type": "page",
-   "date": "2026-12-30",
-   "updated": "2026-12-30"
+   "date": "2026-12-31",
+   "updated": "2026-12-31"
   },
   {
    "url": "/privacy/",
    "title": "Privacy",
    "type": "page",
-   "date": "2026-12-30",
+   "date": "2026-12-31",
    "updated": "2026-12-24"
   }
  ]
