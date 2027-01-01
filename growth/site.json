@@ -1,5 +1,5 @@
 {
- "built": "2026-12-31",
+ "built": "2027-01-01",
  "live": 13,
  "guides": 5,
  "held": [
@@ -29,35 +29,35 @@
    "url": "/about/",
    "title": "About Pop Tap Games",
    "type": "page",
-   "date": "2026-12-31",
-   "updated": "2026-12-31"
+   "date": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "url": "/games/gempop/",
    "title": "Gempop: free gem clicker game",
    "type": "game",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "updated": "2026-12-24"
   },
   {
    "url": "/games/",
    "title": "All games",
    "type": "page",
-   "date": "2026-12-31",
-   "updated": "2026-12-31"
+   "date": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "url": "/games/stackpop/",
    "title": "Stackpop: free money clicker game",
    "type": "game",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "updated": "2026-12-24"
   },
   {
    "url": "/games/swirlpop/",
    "title": "Swirlpop: free lollipop clicker game",
    "type": "game",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "updated": "2026-12-24"
   },
   {
@@ -78,8 +78,8 @@
    "url": "/guides/",
    "title": "Guides and tips",
    "type": "page",
-   "date": "2026-12-31",
-   "updated": "2026-12-31"
+   "date": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "url": "/guides/stackpop-tips-and-strategy/",
@@ -106,14 +106,14 @@
    "url": "/",
    "title": "Pop Tap Games: free idle clicker games to play in your browser",
    "type": "page",
-   "date": "2026-12-31",
-   "updated": "2026-12-31"
+   "date": "2027-01-01",
+   "updated": "2027-01-01"
   },
   {
    "url": "/privacy/",
    "title": "Privacy",
    "type": "page",
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "updated": "2026-12-24"
   }
  ]
