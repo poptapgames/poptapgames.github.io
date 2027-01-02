@@ -1,5 +1,5 @@
 {
- "checked": "2027-01-01 08:05",
+ "checked": "2027-01-02 08:05",
  "days": {
   "2026-12-11": {
    "gempop": {
@@ -377,6 +377,24 @@
    "swirlpop": {
     "count": 1,
     "uniques": 1
+   }
+  },
+  "2027-01-01": {
+   "gempop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "poptapgames.github.io": {
+    "count": 0,
+    "uniques": 0
+   },
+   "stackpop": {
+    "count": 0,
+    "uniques": 0
+   },
+   "swirlpop": {
+    "count": 0,
+    "uniques": 0
    }
   }
  },
